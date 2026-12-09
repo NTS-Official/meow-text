@@ -1,0 +1,45 @@
+[
+  {
+    "label": "dotnet build",
+    "command": "dotnet",
+    "args": ["build", "meow-text.fsproj", "-p:Configuration=Debug"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "reveal": "always",
+    "hide": "on_success",
+    "save": "all"
+  },
+  {
+    "label": "dotnet build (Release)",
+    "command": "dotnet",
+    "args": ["build", "meow-text.fsproj", "-c", "Release"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "reveal": "always",
+    "hide": "on_success",
+    "save": "all"
+  },
+  {
+    "label": "dotnet run",
+    "command": "dotnet",
+    "args": ["run", "--project", "meow-text.fsproj"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "reveal": "always",
+    "hide": "never",
+    "save": "all"
+  },
+  {
+    "label": "dotnet clean",
+    "command": "dotnet",
+    "args": ["clean", "meow-text.fsproj"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "reveal": "always",
+    "hide": "on_success"
+  },
+  {
+    "label": "dotnet restore",
+    "command": "dotnet",
+    "args": ["restore", "meow-text.fsproj"],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "reveal": "always",
+    "hide": "on_success"
+  }
+]

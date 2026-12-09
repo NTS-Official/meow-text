@@ -1,0 +1,22 @@
+[
+  {
+    "label": "Debug meow-text (netcoredbg)",
+    "adapter": "netcoredbg",
+    "request": "launch",
+    "program": "$ZED_WORKTREE_ROOT/bin/Debug/net11.0/meow-text.dll",
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "args": [],
+    "stopAtEntry": false,
+    "justMyCode": true,
+    "build": {
+      "command": "dotnet",
+      "args": ["build", "$ZED_WORKTREE_ROOT/meow-text.fsproj", "-p:Configuration=Debug"]
+    }
+  },
+  {
+    "label": "Attach to .NET process",
+    "adapter": "netcoredbg",
+    "request": "attach",
+    "processId": "$ZED_PICK_PID"
+  }
+]

@@ -1,0 +1,13 @@
+# 旧 Tauri 分支
+/tauri
+
+# .NET 的构建垃圾
+**/bin/
+**/obj/
+**/*.user
+
+# 某些时候不得不使用 Visual Studio 了
+.vs/
+
+# 智能体的垃圾
+.workbuddy/
